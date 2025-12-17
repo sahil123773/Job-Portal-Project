@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container">
+        <form>
+            <input type="text" name="Search Job" placeholder="Search Job" id="userjob">
+            <button type="button" onclick="searching()">Search</button>
+        </form>
+        <label for="filterjobs">Select Options for filter</label>
+        <select name="Filter" id="filterjobs" onchange="showSubFilter()">
+            <option value="1">location</option>
+            <option value="2">experience</option>
+            <option value="3">Remote Jobs</option>
+            <option value="4">Onsite Jobs</option>
+
+        </select>
+
+        <select id="subFilter" onchange="filterjobs()" style="display:none">
+
+        </select>
+
+        <label for="datePost">Select Options for filter jobs by date</label>
+        <select name="DatePost" onchange="DatePosted()" id="datePost">
+            <option value="">Sort By Date</option>
+            <option value="1">Latest Jobs</option>
+            <option value="2">Oldest Jobs</option>
+        </select>
+
+    </div>
+
+    <table>
+        <thead>
+            <tr>
+                <th>jobId</th>
+                <th>title</th>
+                <th>Company Name</th>
+                <th>Job Location</th>
+                <th>Experience</th>
+                <th>Salary</th>
+            </tr>
+        </thead>
+
+        <tbody id="users">
+
+        </tbody>
+    </table>
+    <script src="javascript/script.js"></script>
+</body>
+</html>
